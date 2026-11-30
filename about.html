@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>About | House of the Empress</title>
+
+  <meta
+    name="description"
+    content="Discover House of the Empress, a home for thoughtful digital tools designed to support life’s important growing seasons."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Playfair+Display:wght@600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --cream: #faf7f0;
+      --warm-cream: #f4eee5;
+      --paper: #fffdf8;
+      --sage: #9caf88;
+      --deep-sage: #5c6e4c;
+      --blush: #f0dcd3;
+      --gold: #d4a857;
+      --garnet: #a8475a;
+      --ink: #3a3a2e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(
+          circle at 15% 12%,
+          rgba(240, 220, 211, 0.55),
+          transparent 25rem
+        ),
+        radial-gradient(
+          circle at 85% 78%,
+          rgba(156, 175, 136, 0.22),
+          transparent 28rem
+        ),
+        var(--warm-cream);
+      color: var(--ink);
+      font-family: "EB Garamond", Georgia, serif;
+      font-size: 1.15rem;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .site-header {
+      width: 100%;
+      background: var(--deep-sage);
+      border-bottom: 1px solid rgba(212, 168, 87, 0.65);
+      border-radius: 0 0 18px 18px;
+      box-shadow: 0 8px 24px rgba(58, 58, 46, 0.12);
+    }
+
+    .header-inner {
+      width: 100%;
+      min-height: 70px;
+      padding: 0.75rem clamp(1rem, 3vw, 2.5rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .site-logo {
+      color: var(--cream);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.25rem, 3vw, 1.75rem);
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .site-logo span {
+      color: var(--gold);
+      margin-right: 0.35rem;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(1rem, 3vw, 2rem);
+    }
+
+    .site-nav a {
+      position: relative;
+      color: var(--cream);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+    }
+
+    .site-nav a::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: -6px;
+      left: 0;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 180ms ease;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus {
+      color: var(--gold);
+    }
+
+    .site-nav a:hover::after,
+    .site-nav a:focus::after,
+    .site-nav a[aria-current="page"]::after {
+      transform: scaleX(1);
+    }
+
+    .page-wrap {
+      width: min(1040px, calc(100% - 36px));
+      margin: clamp(32px, 6vw, 72px) auto;
+    }
+
+    .about-card {
+      overflow: hidden;
+      background: rgba(255, 253, 248, 0.96);
+      border: 1px solid rgba(92, 110, 76, 0.2);
+      border-radius: 28px;
+      box-shadow: 0 20px 55px rgba(58, 58, 46, 0.11);
+    }
+
+    .about-hero {
+      position: relative;
+      isolation: isolate;
+      min-height: 430px;
+      padding: clamp(58px, 10vw, 100px) clamp(28px, 8vw, 90px);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      text-align: center;
+      background:
+        linear-gradient(
+          145deg,
+          rgba(92, 110, 76, 0.98),
+          rgba(116, 132, 99, 0.94)
+        );
+      color: var(--cream);
+    }
+
+    .about-hero::before,
+    .about-hero::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      width: 280px;
+      height: 280px;
+      border: 1px solid rgba(212, 168, 87, 0.38);
+      border-radius: 50%;
+    }
+
+    .about-hero::before {
+      top: -145px;
+      left: -90px;
+    }
+
+    .about-hero::after {
+      right: -95px;
+      bottom: -155px;
+    }
+
+    .hero-frame {
+      width: min(720px, 100%);
+      padding: clamp(32px, 7vw, 64px);
+      border: 1px solid rgba(250, 247, 240, 0.5);
+      border-radius: 180px 180px 24px 24px;
+      box-shadow:
+        inset 0 0 0 7px rgba(212, 168, 87, 0.08),
+        0 16px 38px rgba(58, 58, 46, 0.14);
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Playfair Display", Georgia, serif;
+      line-height: 1.22;
+    }
+
+    h1 {
+      max-width: 700px;
+      margin: 0 auto 1.25rem;
+      color: var(--cream);
+      font-size: clamp(2.5rem, 8vw, 4.8rem);
+    }
+
+    .hero-intro {
+      max-width: 610px;
+      margin: 0 auto;
+      color: rgba(250, 247, 240, 0.93);
+      font-size: clamp(1.15rem, 2.5vw, 1.4rem);
+    }
+
+    .gold-mark {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 1.8rem auto 0;
+      color: var(--gold);
+    }
+
+    .gold-mark::before,
+    .gold-mark::after {
+      content: "";
+      width: 58px;
+      height: 1px;
+      background: rgba(212, 168, 87, 0.7);
+    }
+
+    .about-content {
+      padding: clamp(40px, 8vw, 80px);
+    }
+
+    .story {
+      width: min(720px, 100%);
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .section-label {
+      margin: 0 0 0.5rem;
+      color: var(--garnet);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0 0 1.5rem;
+      color: var(--deep-sage);
+      font-size: clamp(1.9rem, 5vw, 2.7rem);
+    }
+
+    .story p {
+      margin: 0 0 1.25rem;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin: clamp(42px, 8vw, 72px) 0;
+    }
+
+    .value-card {
+      padding: 30px 24px;
+      text-align: center;
+      background: var(--cream);
+      border: 1px solid rgba(92, 110, 76, 0.2);
+      border-radius: 18px;
+    }
+
+    .value-number {
+      display: block;
+      margin-bottom: 0.7rem;
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+    }
+
+    .value-card h3 {
+      margin: 0 0 0.6rem;
+      color: var(--deep-sage);
+      font-size: 1.3rem;
+    }
+
+    .value-card p {
+      margin: 0;
+      font-size: 1rem;
+      line-height: 1.55;
+    }
+
+    .featured-section {
+      display: grid;
+      grid-template-columns: minmax(180px, 0.7fr) minmax(0, 1.3fr);
+      gap: clamp(28px, 6vw, 60px);
+      align-items: center;
+      margin-top: 30px;
+      padding: clamp(30px, 6vw, 56px);
+      background: var(--blush);
+      border: 1px solid rgba(168, 71, 90, 0.12);
+      border-radius: 24px;
+    }
+
+    .app-emblem {
+      aspect-ratio: 3 / 4;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      text-align: center;
+      background: var(--deep-sage);
+      color: var(--cream);
+      border: 1px solid var(--gold);
+      border-radius: 120px 120px 18px 18px;
+      box-shadow:
+        inset 0 0 0 7px rgba(250, 247, 240, 0.08),
+        0 14px 28px rgba(58, 58, 46, 0.14);
+    }
+
+    .app-emblem span {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      line-height: 1.25;
+    }
+
+    .app-emblem small {
+      display: block;
+      margin-bottom: 1rem;
+      color: var(--gold);
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .featured-copy h2 {
+      margin-bottom: 1rem;
+    }
+
+    .featured-copy p {
+      margin: 0 0 1rem;
+    }
+
+    .contact-panel {
+      width: min(720px, 100%);
+      margin: clamp(45px, 8vw, 75px) auto 0;
+      padding-top: clamp(36px, 6vw, 55px);
+      text-align: center;
+      border-top: 1px solid rgba(92, 110, 76, 0.22);
+    }
+
+    .contact-panel a {
+      color: var(--deep-sage);
+      font-weight: 600;
+      text-underline-offset: 4px;
+    }
+
+    .contact-panel a:hover,
+    .contact-panel a:focus {
+      color: var(--gold);
+    }
+
+    .closing-line {
+      margin: 2rem 0 0;
+      color: var(--deep-sage);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      font-style: italic;
+    }
+
+    footer {
+      width: min(1040px, calc(100% - 36px));
+      margin: 0 auto 38px;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    footer p {
+      margin: 0.4rem 0;
+    }
+
+    footer a {
+      color: var(--deep-sage);
+      text-underline-offset: 3px;
+    }
+
+    footer a:hover,
+    footer a:focus {
+      color: var(--gold);
+    }
+
+    @media (max-width: 760px) {
+      .header-inner {
+        flex-direction: column;
+        gap: 0.7rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        text-align: center;
+      }
+
+      .site-nav {
+        gap: 1.25rem;
+      }
+
+      .about-hero {
+        min-height: 390px;
+      }
+
+      .hero-frame {
+        border-radius: 130px 130px 20px 20px;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .featured-section {
+        grid-template-columns: 1fr;
+      }
+
+      .app-emblem {
+        width: min(230px, 80%);
+        margin: 0 auto;
+      }
+
+      .featured-copy {
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 430px) {
+      body {
+        font-size: 1.05rem;
+      }
+
+      .page-wrap {
+        width: min(100% - 22px, 1040px);
+        margin-top: 22px;
+      }
+
+      .about-card {
+        border-radius: 20px;
+      }
+
+      .about-hero {
+        min-height: 360px;
+        padding: 42px 18px;
+      }
+
+      .hero-frame {
+        padding: 42px 20px 34px;
+      }
+
+      .about-content {
+        padding: 36px 20px;
+      }
+
+      .site-logo {
+        font-size: 1.25rem;
+      }
+
+      .site-nav a {
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html">
+        <span>✦</span> House of the Empress
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">HOME</a>
+        <a href="index.html#greenhouse">THE DECK</a>
+        <a href="about.html" aria-current="page">ABOUT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <article class="about-card">
+      <section class="about-hero">
+        <div class="hero-frame">
+          <p class="eyebrow">Our story</p>
+
+          <h1>House of the Empress</h1>
+
+          <p class="hero-intro">
+            Thoughtful digital support, inspired by personal experience and
+created for life’s most important seasons.
+          </p>
+
+          <div class="gold-mark" aria-hidden="true">✦</div>
+        </div>
+      </section>
+
+      <div class="about-content">
+        <section class="story">
+          <p class="section-label">Why it began</p>
+          <h2>Created from personal experience</h2>
+        
+          <p>
+            House of the Empress began during my own fertility treatment. There were
+            appointments to remember, medications to manage, results to keep track of
+            and emotions that could change from one day to the next.
+          </p>
+        
+          <p>
+            I wanted one calm, private place where I could keep everything together
+            without the experience feeling clinical or overwhelming. IVF Companion grew
+            from that need — it is the kind of support I wanted beside me during my own
+            treatment.
+          </p>
+        
+          <p>
+            House of the Empress is now a home for thoughtful digital tools created with
+            patience, warmth and an understanding that some seasons of life need a
+            gentler kind of support.
+          </p>
+        </section>
+
+        <section class="values-grid" aria-label="Our values">
+          <article class="value-card">
+            <span class="value-number">I</span>
+            <h3>Thoughtful</h3>
+            <p>
+              Every feature should have a clear purpose and make life feel more
+              manageable.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <span class="value-number">II</span>
+            <h3>Gentle</h3>
+            <p>
+              Calm design, clear language and space to breathe are part of every
+              experience.
+            </p>
+          </article>
+
+          <article class="value-card">
+            <span class="value-number">III</span>
+            <h3>Personal</h3>
+            <p>
+              Our tools are designed for meaningful experiences that deserve
+              patience and care.
+            </p>
+          </article>
+        </section>
+
+        <section class="featured-section">
+          <div class="app-emblem" aria-hidden="true">
+            <span>
+              <small>The first app</small>
+              IVF<br />Companion
+            </span>
+          </div>
+
+          <div class="featured-copy">
+            <p class="section-label">The first chapter</p>
+            <h2>IVF Companion</h2>
+
+            <p>
+              IVF Companion is the first app from House of the Empress. It
+              brings appointments, medications, results, embryo records,
+              expenses and daily wellbeing into one gentle, organised place.
+            </p>
+
+            <p>
+              Fertility treatment can involve a great deal to remember. IVF
+              Companion is intended to make personal tracking feel clearer and
+              more manageable while keeping the experience private and easy to
+              navigate.
+            </p>
+
+            <p>
+              IVF Companion is a personal organisation tool and does not replace
+              advice, diagnosis or treatment from a qualified healthcare
+              professional.
+            </p>
+          </div>
+        </section>
+
+        <section class="contact-panel">
+          <p class="section-label">Get in touch</p>
+          <h2>We would love to hear from you</h2>
+
+          <p>
+            You can contact House of the Empress at
+            <a href="mailto:hello@houseoftheempress.co.uk">
+              hello@houseoftheempress.co.uk
+            </a>.
+          </p>
+
+          <p class="closing-line">
+            Small apps for big growing seasons.
+          </p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p><a href="privacy.html">Privacy Notice</a></p>
+    <p>&copy; 2026 House of the Empress. All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  
+
+  <!-- Tarot card -->
+  <rect
+    x="15"
+    y="7"
+    width="34"
+    height="50"
+    rx="5"
+    fill="#5C6E4C"
+    stroke="#D4A857"
+    stroke-width="3"
+  />
+
+  <!-- Pomegranate crown -->
+  <path
+    d="M26 24 L28 18 L32 22 L36 18 L38 24 Z"
+    fill="#D4A857"
+  />
+
+  <!-- Pomegranate fruit -->
+  <path
+    d="M25 25
+       C21 30 22 41 32 46
+       C42 41 43 30 39 25
+       C35 27 29 27 25 25Z"
+    fill="#A8475A"
+  />
+
+  <!-- Seeds -->
+  <g fill="#F0DCD3">
+    <circle cx="28" cy="32" r="1.7"/>
+    <circle cx="36" cy="32" r="1.7"/>
+    <circle cx="32" cy="37" r="1.7"/>
+    <circle cx="28" cy="40" r="1.4"/>
+    <circle cx="36" cy="40" r="1.4"/>
+  </g>
+</svg>

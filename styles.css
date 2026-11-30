@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  background: linear-gradient(180deg, #2b1b3d 0%, #4a2e5c 100%);
+  color: #f5e9d9;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px 80px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #e9c46a;
+  letter-spacing: 2px;
+}
+
+.tagline {
+  font-size: 1.3rem;
+  margin-top: 10px;
+  color: #f5e9d9;
+  font-style: italic;
+}
+
+section {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #e9c46a;
+  margin-bottom: 20px;
+}
+
+.app-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+.email {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: #e9c46a;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.9rem;
+  color: rgba(245,233,217,0.6);
+}
