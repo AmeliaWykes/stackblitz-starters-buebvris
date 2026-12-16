@@ -1,237 +1,129 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact — House of the Empress</title>
-<meta name="description" content="Get in touch with House of the Empress.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-
-<style>
-  :root {
-    --cream: #FAF7F0;
-    --sage: #9CAF88;
-    --deep-sage: #5C6E4C;
-    --blush: #F0DCD3;
-    --gold: #D4A857;
-    --garnet: #A8475A;
-    --ink: #3A3A2E;
-  }
-
-  * { box-sizing: border-box; }
-
-  body {
-    margin: 0;
-    background: var(--cream);
-    color: var(--ink);
-    font-family: 'EB Garamond', serif;
-    font-size: 1.1rem;
-    line-height: 1.6;
-  }
-
-  .wrap {
-    max-width: 640px;
-    margin: 0 auto;
-    padding: 4rem 1.5rem 3rem;
-  }
-
-  .back-link {
-    display: inline-block;
-    margin-bottom: 2rem;
-    color: var(--deep-sage);
-    text-decoration: none;
-    font-style: italic;
-    border-bottom: 1px solid transparent;
-    transition: border-color 0.3s ease;
-  }
-  .back-link:hover { border-color: var(--deep-sage); }
-
-  h1 {
-    font-family: 'Playfair Display', serif;
-    font-weight: 600;
-    color: var(--deep-sage);
-    font-size: 2.4rem;
-    margin: 0 0 0.5rem;
-  }
-
-  .intro {
-    color: var(--ink);
-    opacity: 0.85;
-    margin-bottom: 2.5rem;
-  }
-
-  .card {
-    background: #fff;
-    border: 1px solid var(--blush);
-    border-radius: 16px;
-    padding: 2.5rem;
-    box-shadow: 0 10px 30px rgba(92, 110, 76, 0.08);
-  }
-
-  label {
-    display: block;
-    font-family: 'Playfair Display', serif;
-    font-size: 0.95rem;
-    color: var(--deep-sage);
-    margin-bottom: 0.4rem;
-    margin-top: 1.4rem;
-  }
-  label:first-of-type { margin-top: 0; }
-
-  input, select, textarea {
-    width: 100%;
-    padding: 0.7rem 0.9rem;
-    border: 1px solid var(--sage);
-    border-radius: 8px;
-    font-family: 'EB Garamond', serif;
-    font-size: 1rem;
-    background: var(--cream);
-    color: var(--ink);
-  }
-
-  input:focus, select:focus, textarea:focus {
-    outline: none;
-    border-color: var(--gold);
-    background: #fff;
-  }
-
-  textarea { resize: vertical; min-height: 120px; }
-
-  button[type="submit"] {
-    margin-top: 2rem;
-    width: 100%;
-    padding: 0.9rem;
-    background: var(--gold);
-    color: #fff;
-    border: none;
-    border-radius: 999px;
-    font-family: 'Playfair Display', serif;
-    font-size: 1.05rem;
-    cursor: pointer;
-    transition: background 0.3s ease;
-  }
-  button[type="submit"]:hover { background: var(--garnet); }
-  button[type="submit"]:disabled { opacity: 0.6; cursor: not-allowed; }
-
-  .status {
-    display: none;
-    margin-top: 1.5rem;
-    padding: 1rem 1.2rem;
-    border-radius: 10px;
-    font-style: italic;
-  }
-  .status.success {
-    display: block;
-    background: var(--blush);
-    color: var(--deep-sage);
-  }
-  .status.error {
-    display: block;
-    background: #fbeaea;
-    color: var(--garnet);
-  }
-
-  footer {
-    max-width: 640px;
-    margin: 3rem auto 0;
-    padding: 2rem 1.5rem;
-    text-align: center;
-    font-size: 0.85rem;
-    color: var(--ink);
-    opacity: 0.7;
-  }
-  footer a { color: var(--deep-sage); }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | House of the Empress</title>
+  <meta name="description" content="Questions about Hatch &amp; Bloom or House of the Empress? Get in touch.">
+  <link rel="canonical" href="https://houseoftheempress.co.uk/contact.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#5c6e4c">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="House of the Empress">
+  <meta property="og:title" content="Contact | House of the Empress">
+  <meta property="og:description" content="Questions about Hatch &amp; Bloom or House of the Empress? Get in touch.">
+  <meta property="og:url" content="https://houseoftheempress.co.uk/contact.html">
+  <meta property="og:image" content="https://houseoftheempress.co.uk/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/site.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-logo" href="/" aria-label="House of the Empress, home">
+        <span class="site-logo-mark" aria-hidden="true">✧</span>
+        <span>
+          <span class="site-logo-title">House of the Empress</span>
+          <span class="site-logo-tagline">flourishing, patient, abundant</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/hatch-and-bloom.html">Hatch &amp; Bloom</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="wrap">
+  <main>
+    <section class="page-hero">
+      <div class="narrow">
+        <p class="kicker">Contact</p>
+        <h1>Get in Touch</h1>
+        <p class="lead">Questions about Hatch &amp; Bloom, House of the Empress, or something else entirely — we’d love to hear from you.</p>
+      </div>
+    </section>
 
-  <a href="/" class="back-link">← Back home</a>
+    <section class="section" style="padding-top:20px">
+      <div class="narrow" style="max-width:600px">
+        <div class="panel">
+          <form class="form" id="contact-form" method="POST" action="https://formspree.io/f/mnpddbzg">
+            <p style="display:none">
+              <label>Don’t fill this out: <input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+            </p>
 
-  <h1>Get in Touch</h1>
-  <p class="intro">Questions about Hatch &amp; Bloom, House of the Empress, or something else entirely — we'd love to hear from you.</p>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
 
-  <div class="card">
-    <form id="contact-form" name="contact" method="POST" action="https://formspree.io/f/mnpddbzg" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="contact" />
-      <p style="display:none;">
-        <label>Don't fill this out: <input name="bot-field" /></label>
-      </p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
 
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" required>
+            <label for="topic">What’s this about?</label>
+            <select id="topic" name="topic">
+              <option value="Hatch &amp; Bloom">Hatch &amp; Bloom</option>
+              <option value="General enquiry">General enquiry</option>
+              <option value="Something else">Something else</option>
+            </select>
 
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
 
-      <label for="topic">What's this about?</label>
-      <select id="topic" name="topic">
-        <option value="Hatch &amp; Bloom">Hatch &amp; Bloom</option>
-        <option value="General enquiry">General enquiry</option>
-        <option value="Something else">Something else</option>
-      </select>
+            <button class="btn" type="submit">Send Message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+        <p class="note">Prefer email? Write to <a href="mailto:hello@houseoftheempress.co.uk">hello@houseoftheempress.co.uk</a>.<br>
+        We use your details only to reply — see our <a href="/privacy.html">Privacy Notice</a>.</p>
+      </div>
+    </section>
 
-      <label for="message">Message</label>
-      <textarea id="message" name="message" required></textarea>
+    <script>
+      (function () {
+        var form = document.getElementById("contact-form");
+        var status = document.getElementById("form-status");
+        var button = form.querySelector('button[type="submit"]');
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          button.disabled = true;
+          button.textContent = "Sending…";
+          fetch(form.action, {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded", "Accept": "application/json" },
+            body: new URLSearchParams(new FormData(form)).toString()
+          })
+            .then(function (response) {
+              if (!response.ok) throw new Error("Form submission was rejected");
+              status.textContent = "Thank you — your message has been received. We’ll be in touch soon.";
+              status.className = "form-status success";
+              form.reset();
+              button.style.display = "none";
+            })
+            .catch(function () {
+              status.textContent = "Something went wrong. Please try again, or email us directly.";
+              status.className = "form-status error";
+              button.disabled = false;
+              button.textContent = "Send Message";
+            });
+        });
+      })();
+    </script>
+  </main>
 
-      <button type="submit">Send Message</button>
-
-      <div class="status" id="form-status"></div>
-    </form>
-  </div>
-
-</div>
-
-<footer>
-  House of the Empress is a trading name of HouseOfTheEmpress LTD, registered in England & Wales. Company No. 17580697.<br>
-  <a href="/privacy.html">Privacy Policy</a> ·
-  © 2026 House of the Empress. All rights reserved.<br>
-  Made with care in the UK 🌿
-</footer>
-
-<script>
-  const form = document.getElementById('contact-form');
-  const status = document.getElementById('form-status');
-  const button = form.querySelector('button[type="submit"]');
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    button.disabled = true;
-    button.textContent = 'Sending…';
-
-    const data = new FormData(form);
-    const body = new URLSearchParams(data).toString();
-
-    fetch('https://formspree.io/f/mnpddbzg', {
-  method: 'POST',
-  headers: {
-    'Content-Type': 'application/x-www-form-urlencoded',
-    'Accept': 'application/json'
-  },
-  body: body
-})
-.then(response => {
-  if (!response.ok) {
-    throw new Error('Form submission was rejected');
-  }
-
-  status.textContent = "Thank you — your message has been received. We'll be in touch soon.";
-  status.className = 'status success';
-  form.reset();
-  button.style.display = 'none';
-})
-.catch(() => {
-  status.textContent = "Something went wrong. Please try again, or email us directly.";
-  status.className = 'status error';
-  button.disabled = false;
-  button.textContent = 'Send Message';
-});
-  });
-</script>
-
+  <footer class="site-footer">
+    <p class="site-footer-mark">✦ Made with care in the UK ✦</p>
+    <p class="site-footer-links">
+      <a href="/privacy.html">Privacy Notice</a>
+      <a href="mailto:hello@houseoftheempress.co.uk">hello@houseoftheempress.co.uk</a>
+    </p>
+    <p>House of the Empress is a trading name of HouseOfTheEmpress LTD, registered in England &amp; Wales. Company No. 17580697</p>
+    <p>© 2026 House of the Empress. All rights reserved.</p>
+  </footer>
 </body>
 </html>
