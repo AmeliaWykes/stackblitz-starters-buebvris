@@ -291,6 +291,10 @@ a {
   margin-bottom: 14px !important;
 }
 
+.site-footer-social {
+  margin-bottom: 14px !important;
+}
+
 .site-footer-mark {
   font-family: var(--script);
   color: var(--gold);
