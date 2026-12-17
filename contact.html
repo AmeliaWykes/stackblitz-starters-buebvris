@@ -54,9 +54,10 @@
     <section class="section" style="padding-top:20px">
       <div class="narrow" style="max-width:600px">
         <div class="panel">
-          <form class="form" id="contact-form" method="POST" action="https://formspree.io/f/mnpddbzg">
+          <form class="form" id="contact-form" name="contact" method="POST" action="/contact-thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact">
             <p style="display:none">
-              <label>Don’t fill this out: <input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+              <label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
             </p>
 
             <label for="name">Name</label>
@@ -93,9 +94,9 @@
           e.preventDefault();
           button.disabled = true;
           button.textContent = "Sending…";
-          fetch(form.action, {
+          fetch("/", {
             method: "POST",
-            headers: { "Content-Type": "application/x-www-form-urlencoded", "Accept": "application/json" },
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
             body: new URLSearchParams(new FormData(form)).toString()
           })
             .then(function (response) {
