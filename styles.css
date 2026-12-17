@@ -15,7 +15,7 @@
   --line: rgba(212, 168, 87, 0.45);
   --shadow: 0 24px 60px -30px rgba(58, 58, 46, 0.35);
   --radius: 22px;
-  --serif: "EB Garamond", Georgia, serif;
+  --serif: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --display: "Playfair Display", Georgia, serif;
   --script: "Dancing Script", cursive;
 }
@@ -33,7 +33,7 @@ html {
 body {
   margin: 0;
   font-family: var(--serif);
-  font-size: 19px;
+  font-size: 17.5px;
   line-height: 1.7;
   color: var(--ink);
   background: var(--cream);
@@ -654,6 +654,7 @@ a {
 /* ---------- Quote ---------- */
 
 .quote {
+  font-family: var(--display);
   max-width: 680px;
   margin: 0 auto;
   text-align: center;
